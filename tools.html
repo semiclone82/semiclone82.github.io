@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Tools — Semi-Clone</title>
+<meta name="description" content="Free simple online tools from Semi-Clone: word counter and character counter.">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0f172a;color:#e2e8f0}
+main{max-width:760px;margin:0 auto;padding:48px 24px}
+h1{margin:0 0 8px}
+a{color:#93c5fd}
+textarea{width:100%;min-height:220px;box-sizing:border-box;padding:14px;border-radius:12px;border:1px solid #334155;background:#1e293b;color:#fff;font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:18px 0}
+.stat{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:16px;text-align:center}
+.stat b{display:block;font-size:1.6rem}
+button{padding:10px 18px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-weight:600;cursor:pointer}
+footer{color:#94a3b8;margin-top:40px;font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<p><a href="index.html">← Semi-Clone home</a></p>
+<h1>Free Tools</h1>
+<p>Simple, free tools that run in your browser. Nothing you type is sent anywhere.</p>
+<h2>Word Counter</h2>
+<label for="text">Paste or type your text:</label>
+<textarea id="text" placeholder="Start typing here..."></textarea>
+<div class="stats">
+<div class="stat"><b id="words">0</b>Words</div>
+<div class="stat"><b id="chars">0</b>Characters</div>
+<div class="stat"><b id="charsNoSpaces">0</b>Chars (no spaces)</div>
+<div class="stat"><b id="sentences">0</b>Sentences</div>
+<div class="stat"><b id="reading">0 min</b>Reading time</div>
+</div>
+<button id="clear" type="button">Clear text</button>
+<footer>© Semi-Clone · <a href="https://semiclone82.blogspot.com/">Blog</a> · <a href="https://www.youtube.com/@HiddenAmericaFiles82">YouTube @HiddenAmericaFiles82</a></footer>
+</main>
+<script>
+const t=document.getElementById('text');
+function update(){
+const v=t.value;
+const words=v.trim()?v.trim().split(/\s+/).length:0;
+document.getElementById('words').textContent=words;
+document.getElementById('chars').textContent=v.length;
+document.getElementById('charsNoSpaces').textContent=v.replace(/\s/g,'').length;
+document.getElementById('sentences').textContent=(v.match(/[.!?]+/g)||[]).length;
+document.getElementById('reading').textContent=(words?Math.max(1,Math.round(words/200)):0)+' min';
+}
+t.addEventListener('input',update);
+document.getElementById('clear').addEventListener('click',()=>{t.value='';update();t.focus();});
+update();
+</script>
+</body>
+</html>
