@@ -3,19 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Tools — Semi-Clone</title>
-<meta name="description" content="Free simple online tools from Semi-Clone: word counter and character counter.">
+<title>Free Online Tools — Word Counter, Case Converter, Password Generator | Semi-Clone</title>
+<meta name="description" content="Free simple online tools from Semi-Clone: word and character counter, case converter, and a strong password generator. Everything runs in your browser — nothing is uploaded.">
+<link rel="canonical" href="https://semiclone82.github.io/tools.html">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Free Online Tools — Semi-Clone">
+<meta property="og:description" content="Word counter, case converter and password generator. Free, private, in your browser.">
+<meta property="og:url" content="https://semiclone82.github.io/tools.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%237c3aed'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
 <style>
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0f172a;color:#e2e8f0}
-main{max-width:760px;margin:0 auto;padding:48px 24px}
-h1{margin:0 0 8px}
-a{color:#93c5fd}
-textarea{width:100%;min-height:220px;box-sizing:border-box;padding:14px;border-radius:12px;border:1px solid #334155;background:#1e293b;color:#fff;font-size:1rem}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;background:#0b1020;color:#e8ecf8;line-height:1.6}
+main{max-width:780px;margin:0 auto;padding:48px 20px}
+a{color:#8fd8f2}h1{margin:0 0 8px}h2{margin-top:48px}
+textarea,input[type=text]{width:100%;box-sizing:border-box;padding:14px;border-radius:12px;border:1px solid #273154;background:#161d33;color:#fff;font-size:1rem}
+textarea{min-height:200px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:18px 0}
-.stat{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:16px;text-align:center}
+.stat{background:#161d33;border:1px solid #273154;border-radius:12px;padding:16px;text-align:center}
 .stat b{display:block;font-size:1.6rem}
-button{padding:10px 18px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-weight:600;cursor:pointer}
-footer{color:#94a3b8;margin-top:40px;font-size:.9rem}
+button{padding:10px 18px;border:0;border-radius:999px;background:#7c3aed;color:#fff;font-weight:700;cursor:pointer;margin:4px 6px 4px 0}
+footer{color:#a7b0cc;margin-top:56px;font-size:.9rem}
 </style>
 </head>
 <body>
@@ -23,7 +29,8 @@ footer{color:#94a3b8;margin-top:40px;font-size:.9rem}
 <p><a href="index.html">← Semi-Clone home</a></p>
 <h1>Free Tools</h1>
 <p>Simple, free tools that run in your browser. Nothing you type is sent anywhere.</p>
-<h2>Word Counter</h2>
+
+<h2>🔢 Word Counter</h2>
 <label for="text">Paste or type your text:</label>
 <textarea id="text" placeholder="Start typing here..."></textarea>
 <div class="stats">
@@ -34,7 +41,23 @@ footer{color:#94a3b8;margin-top:40px;font-size:.9rem}
 <div class="stat"><b id="reading">0 min</b>Reading time</div>
 </div>
 <button id="clear" type="button">Clear text</button>
-<footer>© Semi-Clone · <a href="https://semiclone82.blogspot.com/">Blog</a> · <a href="https://www.youtube.com/@HiddenAmericaFiles82">YouTube @HiddenAmericaFiles82</a></footer>
+
+<h2 id="case">🔠 Case Converter</h2>
+<p>Uses the text in the box above.</p>
+<button data-case="upper">UPPERCASE</button>
+<button data-case="lower">lowercase</button>
+<button data-case="title">Title Case</button>
+<button data-case="sentence">Sentence case</button>
+<button id="copyText">Copy result</button>
+
+<h2 id="password">🔐 Strong Password Generator</h2>
+<p>Made with your device's secure random generator. Never uploaded, never saved.</p>
+<label>Length: <input type="number" id="plen" value="16" min="8" max="64" style="width:70px;padding:8px;border-radius:8px;border:1px solid #273154;background:#161d33;color:#fff"></label>
+<p><input type="text" id="pw" readonly placeholder="Click generate"></p>
+<button id="gen">Generate password</button>
+<button id="copyPw">Copy</button>
+
+<footer>© 2026 Semi-Clone · <a href="https://semiclone82.blogspot.com/">Blog</a> · <a href="https://www.tiktok.com/@semiclone82">TikTok</a> · <a href="https://www.teepublic.com/user/semiclone82">Design store</a></footer>
 </main>
 <script>
 const t=document.getElementById('text');
@@ -49,6 +72,25 @@ document.getElementById('reading').textContent=(words?Math.max(1,Math.round(word
 }
 t.addEventListener('input',update);
 document.getElementById('clear').addEventListener('click',()=>{t.value='';update();t.focus();});
+document.querySelectorAll('[data-case]').forEach(b=>b.addEventListener('click',()=>{
+let v=t.value;
+if(b.dataset.case==='upper')v=v.toUpperCase();
+if(b.dataset.case==='lower')v=v.toLowerCase();
+if(b.dataset.case==='title')v=v.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
+if(b.dataset.case==='sentence')v=v.toLowerCase().replace(/(^\s*\w|[.!?]\s*\w)/g,c=>c.toUpperCase());
+t.value=v;update();
+}));
+document.getElementById('copyText').addEventListener('click',e=>{navigator.clipboard.writeText(t.value);e.target.textContent='Copied ✓';setTimeout(()=>e.target.textContent='Copy result',1600);});
+document.getElementById('gen').addEventListener('click',()=>{
+const n=Math.min(64,Math.max(8,+document.getElementById('plen').value||16));
+const sets=['ABCDEFGHJKLMNPQRSTUVWXYZ','abcdefghijkmnpqrstuvwxyz','23456789','!@#$%&*?'];
+const all=sets.join('');const r=new Uint32Array(n);crypto.getRandomValues(r);
+let p=sets.map((s,i)=>s[r[i]%s.length]);
+for(let i=4;i<n;i++)p.push(all[r[i]%all.length]);
+for(let i=p.length-1;i>0;i--){const j=r[i]%(i+1);[p[i],p[j]]=[p[j],p[i]];}
+document.getElementById('pw').value=p.join('');
+});
+document.getElementById('copyPw').addEventListener('click',e=>{navigator.clipboard.writeText(document.getElementById('pw').value);e.target.textContent='Copied ✓';setTimeout(()=>e.target.textContent='Copy',1600);});
 update();
 </script>
 </body>

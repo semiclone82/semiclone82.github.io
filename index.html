@@ -3,39 +3,159 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Semi-Clone — Practical Tech Tips</title>
-<meta name="description" content="Practical tech tips, AI prompts, and free resources from Semi-Clone.">
+<title>Semi-Clone — Practical AI Prompts, Tech Tips, Android Tricks &amp; Free Tools</title>
+<meta name="description" content="Semi-Clone: free ChatGPT prompts for jobs, resumes, interviews and students, practical AI and Android tips, free online tools, and original funny t-shirt designs.">
+<meta name="keywords" content="AI prompts, ChatGPT prompts, resume prompts, job interview prompts, Android tips, tech tips, free online tools, funny t-shirt designs">
+<link rel="canonical" href="https://semiclone82.github.io/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Semi-Clone">
+<meta property="og:title" content="Semi-Clone — Practical AI Prompts, Tech Tips &amp; Free Tools">
+<meta property="og:description" content="Free ChatGPT prompts for jobs, resumes and interviews, Android tricks, free tools, and original designs — all in one place.">
+<meta property="og:url" content="https://semiclone82.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%237c3aed'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Semi-Clone","url":"https://semiclone82.github.io/","description":"Practical AI prompts, tech tips, Android tricks, free online tools and original t-shirt designs.","sameAs":["https://semiclone82.blogspot.com/","https://www.tiktok.com/@semiclone82","https://github.com/semiclone82","https://www.teepublic.com/user/semiclone82","https://medium.com/@semiclone82"]}
+</script>
 <style>
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0f172a;color:#e2e8f0}
-main{max-width:760px;margin:0 auto;padding:64px 24px;text-align:center}
-h1{font-size:3rem;margin:0 0 12px}
-h2{margin:40px 0 6px;text-align:left}
-p.lead{font-size:1.25rem;color:#cbd5e1;line-height:1.6}
-.links{display:grid;gap:14px;margin:36px 0}
-a.btn{display:block;padding:16px 20px;border-radius:12px;background:#1e293b;color:#fff;text-decoration:none;font-weight:600;border:1px solid #334155;text-align:left}
-a.btn:hover{background:#2563eb}
-footer{color:#94a3b8;font-size:.9rem;margin-top:48px}
+:root{--bg:#0b1020;--card:#161d33;--line:#273154;--text:#e8ecf8;--muted:#a7b0cc;--a:#7c3aed;--b:#06b6d4;--c:#f59e0b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:#8fd8f2;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(11,16,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;align-items:center;gap:22px;padding:14px 0;flex-wrap:wrap}
+.logo{font-size:1.35rem;font-weight:800;color:#fff}.logo span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto;font-size:.95rem}
+.nav nav a{color:var(--muted)}.nav nav a:hover{color:#fff;text-decoration:none}
+.hero{text-align:center;padding:84px 20px 64px;background:radial-gradient(700px 340px at 20% 0%,rgba(124,58,237,.35),transparent),radial-gradient(700px 340px at 85% 10%,rgba(6,182,212,.28),transparent)}
+.hero h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.12;margin:0 0 16px}
+.hero h1 .g{background:linear-gradient(90deg,#a78bfa,#22d3ee,#fbbf24);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:680px;margin:0 auto 30px;color:var(--muted);font-size:1.12rem}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;color:#fff;background:linear-gradient(90deg,var(--a),#2563eb)}
+.btn.alt{background:transparent;border:1.5px solid var(--line);color:var(--text)}
+.btn:hover{text-decoration:none;opacity:.92}
+section{padding:56px 0 8px}
+h2{font-size:1.9rem;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:block;color:var(--text);transition:transform .15s,border-color .15s}
+a.card:hover{transform:translateY(-4px);border-color:#4c5b96;text-decoration:none}
+.card .ic{font-size:2rem}.card h3{margin:12px 0 8px;font-size:1.08rem;line-height:1.35}
+.card p{color:var(--muted);font-size:.94rem;margin:0}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#c4b5fd;background:rgba(124,58,237,.18);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.prompt{background:#0e1528;border:1px solid var(--line);border-radius:14px;padding:18px}
+.prompt h3{margin:0 0 8px;font-size:1rem}.prompt p{color:var(--muted);font-size:.93rem;margin:0 0 14px}
+.copy{border:0;cursor:pointer;padding:9px 18px;border-radius:999px;font-weight:700;background:var(--b);color:#06222a}
+.socials{display:flex;gap:12px;flex-wrap:wrap}
+.socials a{background:var(--card);border:1px solid var(--line);color:var(--text);padding:11px 20px;border-radius:999px;font-weight:600}
+.socials a:hover{border-color:#4c5b96;text-decoration:none}
+.about{background:linear-gradient(135deg,rgba(124,58,237,.18),rgba(6,182,212,.12));border:1px solid var(--line);border-radius:20px;padding:34px}
+footer{border-top:1px solid var(--line);margin-top:70px;padding:34px 0 44px;color:var(--muted);font-size:.92rem;text-align:center}
 </style>
 </head>
 <body>
-<main>
-<h1>Semi-Clone</h1>
-<p class="lead">Practical tech tips, AI prompts, and free resources to help you work smarter online.</p>
-<nav class="links">
-<a class="btn" href="https://semiclone82.blogspot.com/">🌐 Blog — Semi-Clone</a>
-<a class="btn" href="https://semiclone82.blogspot.com/2026/12/50-ai-prompts-that-actually-work-free.html">📄 Free: 50 AI Prompts That Actually Work (PDF post)</a>
-<a class="btn" href="tools.html">🧰 Free Tools — Word Counter</a>
-<a class="btn" href="https://www.youtube.com/@HiddenAmericaFiles82">▶️ YouTube — @HiddenAmericaFiles82</a>
-</nav>
-<h2>Latest posts</h2>
-<nav class="links">
-<a class="btn" href="https://semiclone82.blogspot.com/2026/12/googles-gemini-can-now-shop-and-call.html">Google's Gemini Can Now Shop and Call</a>
-<a class="btn" href="https://semiclone82.blogspot.com/2026/12/whatsapp-is-removing-outside-ai.html">WhatsApp Is Removing Outside AI</a>
-<a class="btn" href="https://semiclone82.blogspot.com/2026/12/androids-december-update-5-new-features.html">Android's December Update: 5 New Features</a>
-<a class="btn" href="https://semiclone82.blogspot.com/2026/12/spotify-wrapped-2026-is-here-how-to.html">Spotify Wrapped 2026 Is Here: How To</a>
-<a class="btn" href="https://semiclone82.blogspot.com/2026/12/50-ai-prompts-that-actually-work-free.html">50 AI Prompts That Actually Work (Free)</a>
-</nav>
-<footer>© Semi-Clone · <a href="https://github.com/semiclone82" style="color:#93c5fd">github.com/semiclone82</a></footer>
+<header><div class="wrap nav">
+<a class="logo" href="/">Semi<span>-Clone</span></a>
+<nav><a href="#guides">Guides</a><a href="#prompts">Free Prompts</a><a href="tools.html">Tools</a><a href="#designs">Designs</a><a href="#follow">Follow</a><a href="#about">About</a></nav>
+</div></header>
+
+<div class="hero">
+<h1>Find the future,<br><span class="g">one practical tip at a time.</span></h1>
+<p>Free AI prompts that actually work, Android tricks, online-safety guides, simple free tools — and a little humour on a t-shirt. No fluff, no hype.</p>
+<div class="btns">
+<a class="btn" href="https://semiclone82.blogspot.com/">Read the blog</a>
+<a class="btn alt" href="#prompts">Get free prompts</a>
+<a class="btn alt" href="tools.html">Free tools</a>
+</div>
+</div>
+
+<main class="wrap">
+
+<section id="guides">
+<h2>📚 Popular guides</h2>
+<p class="sub">The most useful reads from the Semi-Clone blog — job hunting with AI, Android, and everyday tech.</p>
+<div class="grid">
+<a class="card" href="https://semiclone82.blogspot.com/2026/12/free-chatgpt-prompts-for-resume.html"><span class="tag">Jobs</span><div class="ic">📄</div><h3>Free ChatGPT Prompts for Your Resume</h3><p>Turn a plain CV into one that gets callbacks, step by step.</p></a>
+<a class="card" href="https://semiclone82.blogspot.com/2026/12/chatgpt-prompts-job-interview.html"><span class="tag">Interviews</span><div class="ic">🎤</div><h3>ChatGPT Prompts for Job Interviews</h3><p>Practise the hard questions before the real interview does.</p></a>
+<a class="card" href="https://semiclone82.blogspot.com/2026/12/25-ai-prompts-land-your-next-job-free.html"><span class="tag">Jobs</span><div class="ic">🚀</div><h3>25 AI Prompts to Land Your Next Job</h3><p>From job search to salary talk — a complete free prompt pack.</p></a>
+<a class="card" href="https://semiclone82.blogspot.com/2026/12/ai-prompts-for-students.html"><span class="tag">Students</span><div class="ic">🎓</div><h3>AI Prompts for Students</h3><p>Study faster, understand more, and revise without the panic.</p></a>
+<a class="card" href="https://semiclone82.blogspot.com/2026/12/50-ai-prompts-that-actually-work-free.html"><span class="tag">AI</span><div class="ic">✨</div><h3>50 AI Prompts That Actually Work</h3><p>Everyday prompts for work, writing, money and life.</p></a>
+<a class="card" href="https://semiclone82.blogspot.com/2026/12/androids-december-update-5-new-features.html"><span class="tag">Android</span><div class="ic">📱</div><h3>Android's December Update: 5 New Features</h3><p>What just landed on your phone — and where to find it.</p></a>
+<a class="card" href="https://semiclone82.blogspot.com/2026/11/how-to-schedule-message-on-whatsapp.html"><span class="tag">How-to</span><div class="ic">💬</div><h3>How to Schedule a Message on WhatsApp</h3><p>Send it later, exactly on time, without staying awake.</p></a>
+<a class="card" href="https://semiclone82.blogspot.com/2026/12/googles-gemini-can-now-shop-and-call.html"><span class="tag">AI News</span><div class="ic">🛒</div><h3>Google's Gemini Can Now Shop and Call Shops for You</h3><p>What the new AI shopping features really do.</p></a>
+</div>
+</section>
+
+<section id="prompts">
+<h2>🎁 Free prompts — copy &amp; use</h2>
+<p class="sub">Four favourites, free right here. Replace the parts in [brackets]. More packs live on the <a href="https://semiclone82.blogspot.com/">blog</a>.</p>
+<div class="grid">
+<div class="prompt"><h3>Resume fixer</h3><p id="p1">Act as a senior recruiter for [job title]. Rewrite my resume bullet points so each one starts with a strong verb and includes a measurable result. Keep it honest — ask me for numbers instead of inventing them. Here is my resume: [paste]</p><button class="copy" data-t="p1">Copy prompt</button></div>
+<div class="prompt"><h3>Mock interviewer</h3><p id="p2">You are interviewing me for a [job title] role. Ask me one question at a time, wait for my answer, then give short honest feedback and a better version of my answer before the next question. Start with "Tell me about yourself."</p><button class="copy" data-t="p2">Copy prompt</button></div>
+<div class="prompt"><h3>Learn anything fast</h3><p id="p3">Explain [topic] to me like I'm smart but new to it: first a one-sentence version, then a real-life example, then the 3 mistakes beginners make, then quiz me with 5 questions.</p><button class="copy" data-t="p3">Copy prompt</button></div>
+<div class="prompt"><h3>Small-business post writer</h3><p id="p4">I run a [type of business] for [customers]. Write 7 short social media posts for this week — one tip, one story, one offer, one question, one behind-the-scenes, one customer win, one weekend post. Friendly, no hype, no emojis overload.</p><button class="copy" data-t="p4">Copy prompt</button></div>
+</div>
+</section>
+
+<section id="tools">
+<h2>🧰 Free tools</h2>
+<p class="sub">Simple tools that run entirely in your browser. Nothing you type is sent anywhere.</p>
+<div class="grid">
+<a class="card" href="tools.html"><div class="ic">🔢</div><h3>Word &amp; Character Counter</h3><p>Words, characters, sentences and reading time, instantly.</p></a>
+<a class="card" href="tools.html#case"><div class="ic">🔠</div><h3>Case Converter</h3><p>UPPERCASE, lowercase, Title Case and more in one click.</p></a>
+<a class="card" href="tools.html#password"><div class="ic">🔐</div><h3>Strong Password Generator</h3><p>Random passwords made on your own device, never uploaded.</p></a>
+</div>
+</section>
+
+<section id="designs">
+<h2>👕 Original designs</h2>
+<p class="sub">Funny, cosy art for night owls, readers, coffee lovers and coders — on t-shirts, stickers, mugs, hats and totes at the <a href="https://www.teepublic.com/user/semiclone82">Semi-Clone TeePublic store</a>.</p>
+<div class="grid">
+<a class="card" href="https://www.teepublic.com/t-shirt/104091371-purr-first-people-later-funny-cat-coffee"><div class="ic">🐱</div><h3>Purr First, People Later</h3><p>Funny cat coffee design for introverts.</p></a>
+<a class="card" href="https://www.teepublic.com/t-shirt/104091834-i-work-while-the-city-dreams-night-shift"><div class="ic">🌙</div><h3>I Work While the City Dreams</h3><p>Night-shift pride, drawn by a night-shift worker.</p></a>
+<a class="card" href="https://www.teepublic.com/t-shirt/104091937-social-plans-i-have-chapters-introvert-book-lover"><div class="ic">📖</div><h3>Social Plans? I Have Chapters</h3><p>For book lovers with better plans.</p></a>
+<a class="card" href="https://www.teepublic.com/t-shirt/104092033-take-the-quiet-trail-retro-mountain-hiker"><div class="ic">🏔️</div><h3>Take the Quiet Trail</h3><p>Retro mountain hiker sunset.</p></a>
+<a class="card" href="https://www.teepublic.com/t-shirt/104092139-sleep-exe-not-found-funny-programmer-coffee"><div class="ic">💻</div><h3>Sleep.exe Not Found</h3><p>Programmer coffee humour.</p></a>
+<a class="card" href="https://www.teepublic.com/user/semiclone82"><div class="ic">🛍️</div><h3>See the whole store →</h3><p>New designs added regularly — raccoons, nurses, frogs and more.</p></a>
+</div>
+</section>
+
+<section id="follow">
+<h2>👋 Follow Semi-Clone</h2>
+<p class="sub">Short AI and job-tip videos on TikTok, and daily tech posts everywhere else.</p>
+<div class="socials">
+<a href="https://www.tiktok.com/@semiclone82">🎵 TikTok</a>
+<a href="https://semiclone82.blogspot.com/">📝 Blog</a>
+<a href="https://medium.com/@semiclone82">Medium</a>
+<a href="https://www.quora.com/profile/Md-Rasel-Mia-515">Quora</a>
+<a href="https://github.com/semiclone82">GitHub</a>
+<a href="https://gettr.com/user/cardchurch">Gettr</a>
+<a href="https://wnsocial.com/semiclone82">WN Social</a>
+<a href="https://www.minds.com/semiclone82/">Minds</a>
+<a href="https://mewe.com/semiclone82/posts">MeWe</a>
+<a href="https://app.parler.com/semiclone82">Parler</a>
+</div>
+</section>
+
+<section id="about">
+<div class="about">
+<h2>About Semi-Clone</h2>
+<p>Semi-Clone is built at night, alongside a night-shift job, by someone who believes useful technology should be explained plainly — no jargon walls, no fake promises, no "gurus". If a prompt, trick or tool here saves you an hour or lands you an interview, it has done its job.</p>
+<p style="margin-bottom:0">Start with the <a href="https://semiclone82.blogspot.com/">blog</a>, grab a <a href="#prompts">free prompt</a>, or say hello on <a href="https://www.tiktok.com/@semiclone82">TikTok</a>.</p>
+</div>
+</section>
+
 </main>
+<footer>
+<div class="wrap">© 2026 Semi-Clone · <a href="https://semiclone82.blogspot.com/">Blog</a> · <a href="tools.html">Free tools</a> · <a href="https://www.teepublic.com/user/semiclone82">Design store</a> · Made at night, with coffee. ☕</div>
+</footer>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+var t=document.getElementById(b.dataset.t).textContent;
+navigator.clipboard.writeText(t).then(function(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy prompt'},1800)});
+})});
+</script>
 </body>
 </html>
